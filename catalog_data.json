@@ -25578,5 +25578,15 @@
     "ean": "0190349750503",
     "desc": "Guantes Alta Temperatura 500°c Crossmaster Aramida 9975050 Amarillo/negro",
     "marca": "Crossmaster"
+  },
+  "SOLKSI160": {
+    "ean": "",
+    "desc": "Soldadora Inverter 160a Kld Kldsi160 Electrodo Con Máscara Azul",
+    "marca": "KLD"
+  },
+  "SOLKSI200": {
+    "ean": "",
+    "desc": "Soldadora Inverter 200a Kld Kldsi200 Electrodo Con Máscara Azul",
+    "marca": "KLD"
   }
 }
