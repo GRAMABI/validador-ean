@@ -25130,7 +25130,7 @@
     "marca": "Dowen Pagio"
   },
   "NIVLC9936182": {
-    "ean": "",
+    "ean": "190349361822",
     "desc": "Nivel Láser 360 3d 12 Líneas Verde Crossmaster 9936182 20m",
     "marca": "Crossmaster"
   },
@@ -25370,7 +25370,7 @@
     "marca": "Lüsqtoff"
   },
   "CEPLCEL150008B": {
-    "ean": "",
+    "ean": "7799108066720",
     "desc": "Cepillo Garlopa A Batería Lusqtoff Cel15000-8b Brushless 18v Naranja",
     "marca": "Lüsqtoff"
   },
@@ -25588,5 +25588,15 @@
     "ean": "",
     "desc": "Soldadora Inverter 200a Kld Kldsi200 Electrodo Con Máscara Azul",
     "marca": "KLD"
+  },
+  "GELBTA521310": {
+    "ean": "7796072992376",
+    "desc": "Generador Inverter Bta 2500w Insonorizado Gi2500am Nafta 4t",
+    "marca": "BTA"
+  },
+  "TRACB878094": {
+    "ean": "",
+    "desc": "Tractor Corta Césped Giro Cero 23hp 1060mm Bta American Cut",
+    "marca": "BTA"
   }
 }
