@@ -25618,5 +25618,90 @@
     "ean": "7798125158845",
     "desc": "Sellador Elastomérico Cauchogoma Liquitech Negro 5 L Techos",
     "marca": "Liquitech"
+  },
+  "APSGUSEK2": {
+    "ean": "2011492848672",
+    "desc": "Guantes Soldar Esab Heavy Duty + Piqueta Esab Soldador Negro",
+    "marca": "Esab"
+  },
+  "BORL188BK1": {
+    "ean": "2011171640986",
+    "desc": "Bordeadora Inalambrica Lusqtoff 18v + Bateria 4ah Naranja",
+    "marca": "Lüsqtoff"
+  },
+  "CLAPP2K1": {
+    "ean": "2070327668267",
+    "desc": "Clavos Punta Paris Acindar 1 Kg 2 PuLG + 1 Kg 2 1/2 PuLG",
+    "marca": "Acindar"
+  },
+  "DESCANMGDC500K1": {
+    "ean": "2088401599864",
+    "desc": "Merclin Destapa Cañerias Gel 500 Ml + Elimina Olores 1 L",
+    "marca": "Merclin"
+  },
+  "ELC250K1": {
+    "ean": "2013443631920",
+    "desc": "Electrodos Esab Ok 46.13 Kit 2,50 Mm 1 Kg + 3,20 Mm 1 Kg Azul",
+    "marca": "Esab"
+  },
+  "ELCA200K1": {
+    "ean": "2009263659961",
+    "desc": "Electrodos Acindar 6013 Kit 2,00 Mm 1 Kg + 2,50 Mm 1 Kg",
+    "marca": "Acindar"
+  },
+  "ELCA250K1": {
+    "ean": "2059215178224",
+    "desc": "Electrodos Acindar 6013 Kit 2,50 Mm 1 Kg + 3,25 Mm 1 Kg",
+    "marca": "Acindar"
+  },
+  "ELCL200K1": {
+    "ean": "2010578277573",
+    "desc": "Electrodos Lusqtoff 6013 Kit 2,00 Mm 1 Kg + 2,50 Mm 1 Kg Azul",
+    "marca": "Lüsqtoff"
+  },
+  "GELBTA521340": {
+    "ean": "7796072992413",
+    "desc": "Generador Inverter Bta 13000w Trifásico Arranque Eléctrico",
+    "marca": "BTA"
+  },
+  "GRIP21201NEK1": {
+    "ean": "2070293922561",
+    "desc": "Griferia Baño Piazza Level Negro Mate Lavatorio + Bidet Negro",
+    "marca": "Piazza"
+  },
+  "LIMMLGG500K1": {
+    "ean": "2002838424704",
+    "desc": "Merclin Kit Baño Limpia Griferias Gel + Quita Sarro 500 Ml",
+    "marca": "Merclin"
+  },
+  "MASLMCG1G": {
+    "ean": "7798125160015",
+    "desc": "Masilla Selladora Cauchogoma Liquitech Gris 1 Kg Grietas",
+    "marca": "Liquitech"
+  },
+  "SOLE210K1": {
+    "ean": "2032207094078",
+    "desc": "Soldadora Esab Rogue Em 210 Mig + Careta Fotosensible A20 Amarillo/negro",
+    "marca": "Esab"
+  },
+  "SOLEH160IMMFLUXK2": {
+    "ean": "2095794099277",
+    "desc": "Soldadora Mig 160 Esab Handyarc + Careta Fotosensible A10",
+    "marca": "Esab"
+  },
+  "SOLEH160IMMFLUXK3": {
+    "ean": "2020035729774",
+    "desc": "Soldadora Mig 160 Esab Handyarc + Alambre Flux 0,80 5 Kg 1212855 + 751429",
+    "marca": "Esab"
+  },
+  "VAAMFIK1": {
+    "ean": "2004549463812",
+    "desc": "Membrana Facil Aerosol Kit 1 Incolora + 1 Blanca 440 Cc Incolora + Blanca",
+    "marca": "Membrana Fácil"
+  },
+  "VAATEL1RPK1": {
+    "ean": "2067866806397",
+    "desc": "Set Matero Lusqtoff Termo Acero 1 Litro + Mate 300 Ml Rosa Rosa",
+    "marca": "Lüsqtoff"
   }
 }
