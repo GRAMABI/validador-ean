@@ -25365,7 +25365,7 @@
     "marca": "Dogo"
   },
   "BOMLBSPL328B": {
-    "ean": "",
+    "ean": "7799108066874",
     "desc": "Bomba Portátil A Batería Lusqtoff Bspl32-8b 18v Sumergible",
     "marca": "Lüsqtoff"
   },
@@ -25702,6 +25702,56 @@
   "VAATEL1RPK1": {
     "ean": "2067866806397",
     "desc": "Set Matero Lusqtoff Termo Acero 1 Litro + Mate 300 Ml Rosa Rosa",
+    "marca": "Lüsqtoff"
+  },
+  "AMALAML115B8BK": {
+    "ean": "2066491951809",
+    "desc": "Amoladora Angular 115mm 18v Lusqtoff Aml115b-8bk Batería 4ah",
+    "marca": "Lüsqtoff"
+  },
+  "BOMLBSL608B": {
+    "ean": "",
+    "desc": "Bomba Sumergible A Batería 18v Lusqtoff Bsl60-8b 60 L/min",
+    "marca": "Lüsqtoff"
+  },
+  "GRIP10027NE": {
+    "ean": "7799100230297",
+    "desc": "Grifería Cocina Mesada Monocomando Piazza Emblem 10027ne Negro Mate",
+    "marca": "Piazza"
+  },
+  "HIDL14007": {
+    "ean": "2035847496660",
+    "desc": "Hidrolavadora Eléctrica Lusqtoff Hl1400-7 1400w 70 Bar 220v Negro",
+    "marca": "Lüsqtoff"
+  },
+  "HORLHO120L8": {
+    "ean": "",
+    "desc": "Hormigonera De Volteo 120 L 550w 220v Lusqtoff Ho120l-8",
+    "marca": "Lüsqtoff"
+  },
+  "HORLHO200L8": {
+    "ean": "",
+    "desc": "Hormigonera De Volteo 200 L 900w 220v Lusqtoff Ho200l-8",
+    "marca": "Lüsqtoff"
+  },
+  "HORLHO260L8": {
+    "ean": "",
+    "desc": "Hormigonera De Volteo 260 L 1200w 220v Lusqtoff Ho260l-8",
+    "marca": "Lüsqtoff"
+  },
+  "PARLPL188B": {
+    "ean": "",
+    "desc": "Parlante Bluetooth A Batería 18v Lusqtoff Pl18-8b Powerbank",
+    "marca": "Lüsqtoff"
+  },
+  "ROTLRML15508": {
+    "ean": "",
+    "desc": "Rotomartillo Sds Plus 1500w Lusqtoff Rml1550-8 5.5j Maletín",
+    "marca": "Lüsqtoff"
+  },
+  "SCBLSML2000PL8": {
+    "ean": "",
+    "desc": "Sierra De Banco Plegable 2000w 250mm Lusqtoff Sml2000pl-8",
     "marca": "Lüsqtoff"
   }
 }
