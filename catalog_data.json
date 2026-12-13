@@ -25753,5 +25753,50 @@
     "ean": "",
     "desc": "Sierra De Banco Plegable 2000w 250mm Lusqtoff Sml2000pl-8",
     "marca": "Lüsqtoff"
+  },
+  "AERLAMP3": {
+    "ean": "2068778788528",
+    "desc": "Pack X3 Arranca Motores Aerosol Lusqtoff Nafta Diesel Gnc",
+    "marca": "Lüsqtoff"
+  },
+  "ALSFL080X1P3": {
+    "ean": "2032751374404",
+    "desc": "3 Rollos Alambre Soldar Mig Flux Sin Gas 0.8mm 1kg Lusqtoff",
+    "marca": "Lüsqtoff"
+  },
+  "ALSFL080X1P4": {
+    "ean": "2013613197287",
+    "desc": "4 Rollos Alambre Soldar Mig Flux Sin Gas 0.8mm 1kg Lusqtoff",
+    "marca": "Lüsqtoff"
+  },
+  "ALSFL080X1P5": {
+    "ean": "2032172330218",
+    "desc": "5 Rollos Alambre Soldar Mig Flux Sin Gas 0.8mm 1kg Lusqtoff",
+    "marca": "Lüsqtoff"
+  },
+  "PULL5509K1": {
+    "ean": "2073300945669",
+    "desc": "Pulidora De Banco Lusqtoff Pbl550-9 550w Con Pie Pedestal Negro",
+    "marca": "Lüsqtoff"
+  },
+  "SOLL1208DKK1": {
+    "ean": "2018895252488",
+    "desc": "Soldadora Inverter Dual Lusqtoff Sml120-8dk + Amoladora 720w Naranja",
+    "marca": "Lüsqtoff"
+  },
+  "SOLLI100CK3": {
+    "ean": "2040490266232",
+    "desc": "Soldadora Lusqtoff Megairon 100 Máscara Escuadras Electrodos Naranja/negro",
+    "marca": "Lüsqtoff"
+  },
+  "SOLLI140CK1": {
+    "ean": "2074871030617",
+    "desc": "Soldadora Lusqtoff Megairon 140 Máscara Escuadras Electrodos",
+    "marca": "Lüsqtoff"
+  },
+  "VAASINLP12": {
+    "ean": "2073366843633",
+    "desc": "Pack X12 Silicona Neutra Transparente Lusqtoff 280ml",
+    "marca": "Lüsqtoff"
   }
 }
