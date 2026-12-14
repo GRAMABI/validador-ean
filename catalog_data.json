@@ -15435,7 +15435,7 @@
     "marca": "Lüsqtoff"
   },
   "VAACONL009": {
-    "ean": "",
+    "ean": "7799108059203",
     "desc": "Conservadora Lusqtoff 45 Litros Heladera Portátil Portavasos LOD009",
     "marca": "Lüsqtoff"
   },
@@ -25100,7 +25100,7 @@
     "marca": "Dowen Pagio"
   },
   "ROTD9993199": {
-    "ean": "",
+    "ean": "7796072931993",
     "desc": "Rotomartillo Inalámbrico Sds Max 10j 36v Dowen Pagio Rm1810p Naranja",
     "marca": "Dowen Pagio"
   },
@@ -25798,5 +25798,10 @@
     "ean": "2073366843633",
     "desc": "Pack X12 Silicona Neutra Transparente Lusqtoff 280ml",
     "marca": "Lüsqtoff"
+  },
+  "SOLKSMIG130": {
+    "ean": "7798295029815",
+    "desc": "Soldadora Inverter 130a Kld Kldsmig130 Mig Mma Electrodo Azul",
+    "marca": "KLD"
   }
 }
