@@ -25803,5 +25803,145 @@
     "ean": "7798295029815",
     "desc": "Soldadora Inverter 130a Kld Kldsmig130 Mig Mma Electrodo Azul",
     "marca": "KLD"
+  },
+  "AMAMT10104043": {
+    "ean": "",
+    "desc": "Amasadora Rápida Profesional Moretti Mixer 30",
+    "marca": "Moretti"
+  },
+  "AMAMT10104067": {
+    "ean": "",
+    "desc": "Amasadora Rápida Profesional Moretti Mixer 60",
+    "marca": "Moretti"
+  },
+  "BATMT10104084": {
+    "ean": "",
+    "desc": "Batidora Planetaria Industrial Moretti Ultra 10 Litros",
+    "marca": "Moretti"
+  },
+  "BATMT10104090": {
+    "ean": "",
+    "desc": "Batidora Planetaria Industrial Moretti Ultra 20 Litros",
+    "marca": "Moretti"
+  },
+  "BATMT10104144": {
+    "ean": "",
+    "desc": "Batidora De Mano Industrial Moretti Spinner-270 270 W Negro 50 Hz/ 60 Hz",
+    "marca": "Moretti"
+  },
+  "BATMT10104156": {
+    "ean": "",
+    "desc": "Batidora De Mano Industrial Moretti Spinner-350 350 W Gris 50 Hz X 60 Hz",
+    "marca": "Moretti"
+  },
+  "BATMT10104157": {
+    "ean": "",
+    "desc": "Batidora De Mano Industrial Moretti Spinner-850 850 W Gris",
+    "marca": "Moretti"
+  },
+  "BATMT10104192": {
+    "ean": "",
+    "desc": "Batidora Planetaria Industrial Moretti Dynamix 20 Litros",
+    "marca": "Moretti"
+  },
+  "BATMT10104193": {
+    "ean": "",
+    "desc": "Batidora Planetaria Industrial Moretti Dynamix 30 Litros",
+    "marca": "Moretti"
+  },
+  "BATMT10104226": {
+    "ean": "",
+    "desc": "Batidora Planetaria Moretti Mixer 7 Xp Black 7 L 500 W Negro 50 Hz / 60 Hz",
+    "marca": "Moretti"
+  },
+  "BATMT10104240": {
+    "ean": "",
+    "desc": "Batidora Planetaria Moretti Mixer 10 Xp 10 L 500 W Plateado 50 Hz",
+    "marca": "Moretti"
+  },
+  "CORMT10104002": {
+    "ean": "",
+    "desc": "Cortadora De Fiambre Eléctrica Moretti Trecento 300 Mm Plateado",
+    "marca": "Moretti"
+  },
+  "CORMT10104241": {
+    "ean": "",
+    "desc": "Cortadora De Fiambre Profesional Moretti Trecento S 300 Mm Plateado",
+    "marca": "Moretti"
+  },
+  "CORMT10104243": {
+    "ean": "",
+    "desc": "Cortadora De Fiambre Profesional Moretti Trecento 30s 330mm Plateado",
+    "marca": "Moretti"
+  },
+  "FREMT10104026": {
+    "ean": "",
+    "desc": "Freidora Eléctrica Industrial Moretti Fryer-8 8 L 2600 W Plata 50 Hz",
+    "marca": "Moretti"
+  },
+  "GRIMT10104228": {
+    "ean": "",
+    "desc": "Grill Panini Eléctrico Moretti Panini Press 220 V Plateado",
+    "marca": "Moretti"
+  },
+  "GRIMT10104229": {
+    "ean": "",
+    "desc": "Grill Panini Eléctrico Moretti Panini Press One 220 V Plateado",
+    "marca": "Moretti"
+  },
+  "GRIMT10104230": {
+    "ean": "",
+    "desc": "Grill Panini Doble Eléctrico Moretti Panini Press Double Plateado",
+    "marca": "Moretti"
+  },
+  "HORMT10104218": {
+    "ean": "",
+    "desc": "Horno Convector Eléctrico Moretti Deli-4n 4 Bandejas",
+    "marca": "Moretti"
+  },
+  "HORMT10104219": {
+    "ean": "",
+    "desc": "Horno Convector Industrial Moretti Bakery 5 Bandejas 220v Gris Oscuro",
+    "marca": "Moretti"
+  },
+  "LICMT10104148": {
+    "ean": "",
+    "desc": "Licuadora Comercial Moretti Masterblend Pro 2 L 1500 W Negro",
+    "marca": "Moretti"
+  },
+  "LICMT10104245": {
+    "ean": "",
+    "desc": "Licuadora Profesional Moretti Vertex 2 L 2000 W Blanca Blanco",
+    "marca": "Moretti"
+  },
+  "LICMT10104246": {
+    "ean": "",
+    "desc": "Licuadora Profesional Moretti Vertex Ss Vaso Acero Inox 2 L Negro/plateado",
+    "marca": "Moretti"
+  },
+  "MESMT10104213": {
+    "ean": "",
+    "desc": "Mesa De Trabajo Gastronómica Moretti Acero Inox 140 Cm",
+    "marca": "Moretti"
+  },
+  "MESMT10104214": {
+    "ean": "",
+    "desc": "Mesa De Trabajo Gastronómica Moretti Acero Inox 160 Cm",
+    "marca": "Moretti"
+  },
+  "PELMT10104097": {
+    "ean": "",
+    "desc": "Peladora De Papas Industrial Moretti Peeler 18 Kg",
+    "marca": "Moretti"
+  },
+  "PROMT10104017": {
+    "ean": "",
+    "desc": "Procesadora Industrial Moretti Vc-65 750 W Vegetales Quesos Acero",
+    "marca": "Moretti"
+  },
+  "TOSMT10104221": {
+    "ean": "",
+    "desc": "Tostadora De Pan De Hamburguesa Moretti Bun Toaster 2000 W Plateado",
+    "marca": "Moretti"
   }
 }
