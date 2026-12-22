@@ -26118,5 +26118,20 @@
     "ean": "7796072992123",
     "desc": "Tanque Para Gasoil 430 Litros Con Bomba Trasvase 12v Bta",
     "marca": "BTA"
+  },
+  "SECW100B2026": {
+    "ean": "7890052002458",
+    "desc": "Secarropas Centrífugo Wanke Comfort 10kg Negro Cwat100b2026 Negro",
+    "marca": "Wanke"
+  },
+  "SECW100S2026": {
+    "ean": "7890052002670",
+    "desc": "Secarropas Centrífugo Wanke Comfort 10kg Gris Cwat100s2026 Gris",
+    "marca": "Wanke"
+  },
+  "SECW100W2026": {
+    "ean": "7890052002441",
+    "desc": "Secarropas Centrífugo Wanke Comfort 10kg Blanco Cwat100w2026 Blanco",
+    "marca": "Wanke"
   }
 }
